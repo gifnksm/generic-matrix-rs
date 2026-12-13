@@ -13,7 +13,7 @@ description = "Manipulations and data types that represent 2d matrix."
 maintenance = { status = "passively-maintained" }
 
 [dependencies]
-num-traits = "0.2"
+num-traits = "0.2.19"
 
 [package.metadata.release]
 pre-release-replacements = [
